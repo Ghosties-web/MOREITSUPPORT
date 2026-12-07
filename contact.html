@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact MOREITSUPPORT for an estimate.">
+    <title>Contact | MOREITSUPPORT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav class="navbar navbar-expand-lg site-nav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">MOREITSUPPORT</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricelist.html">Price list</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pc-building.html">PC building</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+<main>
+    <section class="page-title">
+        <div class="container">
+            <h1>Contact</h1>
+            <p class="lead">Tell me what you need and I will reply with an estimate.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-7 col-12">
+                    <h2>Send a message</h2>
+                    <form class="contact-form">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                        <label for="service">What do you need?</label>
+                        <select id="service" name="service">
+                            <option>PC building</option>
+                            <option>Troubleshooting</option>
+                            <option>Windows setup</option>
+                            <option>Cleaning and yearly service</option>
+                            <option>Something else</option>
+                        </select>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5"></textarea>
+                        <input type="submit" value="Send message">
+                    </form>
+                </div>
+                <div class="col-lg-5 col-12">
+                    <h2>Opening hours</h2>
+                    <div class="table-responsive">
+                        <table class="table price-table">
+                            <tbody>
+                                <tr><td>Monday to Friday</td><td>16:00 to 20:00</td></tr>
+                                <tr><td>Saturday</td><td>10:00 to 16:00</td></tr>
+                                <tr><td>Sunday</td><td>Closed</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>Email: <a href="mailto:maria.ferreira.de.lima.santos@student.laurea.fi">maf00049@laurea.fi</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-alt">
+        <div class="container">
+            <h2>Commonly asked questions</h2>
+            <div class="accordion" id="faqList">
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq0" aria-expanded="false" aria-controls="faq0">Do I need to bring my charger and cables?</button>
+                    </h3>
+                    <div id="faq0" class="accordion-collapse collapse" data-bs-parent="#faqList">
+                        <div class="accordion-body">Yes, for laptops please bring the charger. For desktop computers, bring the power cable.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">Will you see my private files?</button>
+                    </h3>
+                    <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqList">
+                        <div class="accordion-body">I only open what is needed to fix the problem. If you want, you can be present during the work, to ensure your privacy.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">How long does a repair take?</button>
+                    </h3>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqList">
+                        <div class="accordion-body">Most jobs take one to three days. Rush service is available for an extra fee. Keep in mind that more complex issues may take longer.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">Can you build a PC with parts I already have?</button>
+                    </h3>
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqList">
+                        <div class="accordion-body">Yes. I check that the parts work together and tell you what is missing.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="site-footer">
+    <div class="container">
+        <p>MOREITSUPPORT &ndash; PC building, repairs and setup</p>
+        <p><a href="contact.html">Contact</a> | <a href="pricelist.html">Price list</a></p>
+        <p>Copyright 2026 MOREITSUPPORT. All rights reserved.</p>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
