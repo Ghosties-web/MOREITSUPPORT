@@ -262,4 +262,6 @@ footer p {
 
 @media (max-width: 666px) {
     .gallery-carousel img {
-        height:
+        height: 333px;
+    }
+}
