@@ -236,3 +236,30 @@ footer p {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+.gallery-carousel {
+    margin: 0 auto;
+    max-width: 600px;
+}
+
+.gallery-carousel img {
+    background-color: #f9d3e6;
+    height: 360px;
+    object-fit: contain;
+}
+
+.gallery-carousel .carousel-caption {
+    background-color: rgba(74, 18, 55, 0.75);
+    border-radius: 4px;
+    bottom: 1rem;
+    padding: 0.3rem;
+}
+
+.gallery-carousel .carousel-caption h3 {
+    color: #ffffff;
+    font-size: 1rem;
+    margin: 0;
+}
+
+@media (max-width: 767.98px) {
+    .gallery-carousel img {
+        height:
