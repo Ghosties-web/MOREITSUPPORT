@@ -237,7 +237,7 @@ footer p {
     }
 }
 .gallery-carousel {
-    margin: 0 auto;
+    margin: 0 auto 3rem;
     max-width: 600px;
 }
 
@@ -258,6 +258,14 @@ footer p {
     color: #ffffff;
     font-size: 1rem;
     margin: 0;
+}
+
+.gallery-carousel .carousel-indicators {
+    bottom: -3rem;
+}
+
+.gallery-carousel .carousel-indicators [data-bs-target] {
+    background-color: #4a1237;
 }
 
 @media (max-width: 666px) {
